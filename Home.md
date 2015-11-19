@@ -4,7 +4,8 @@ The first thing to figure out, is if we could generate a [Nulecule](http://www.p
 Yes we can! By using `grasshopper nulecule guess`:
 
 ```
-$ ./grasshopper --experimental nulecule guess test-fixtures/Dockerfile-postgresql.rhel7 
+$ ./grasshopper --experimental nulecule guess \
+test-fixtures/Dockerfile-postgresql.rhel7 
 Logging to grasshopper.log
 ---
 specversion: 0.0.2
