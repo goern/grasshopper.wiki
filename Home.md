@@ -5,7 +5,7 @@ Yes we can! By using `grasshopper nulecule guess`:
 
 ```
 $ ./grasshopper --experimental nulecule guess \
-test-fixtures/Dockerfile-postgresql.rhel7 
+                test-fixtures/Dockerfile-postgresql.rhel7 
 Logging to grasshopper.log
 ---
 specversion: 0.0.2
