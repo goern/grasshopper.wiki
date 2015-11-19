@@ -1,4 +1,4 @@
-Welcome to the Grasshopper wiki!
+# Welcome to the Grasshopper wiki!
 
 The first thing to figure out, is if we could generate a [Nulecule](http://www.projectatomic.io/nulecule/spec/0.0.2/index.html) file from a very well/[rich annotated Dockerfile](https://github.com/goern/postgresql/blob/feature/enhanced-labels/9.4/Dockerfile.rhel7).
 Yes we can! By using `grasshopper nulecule guess`:
@@ -21,3 +21,9 @@ requirements:
     size: 1
 
 ```
+
+## The Index
+
+Working with Nulecules means reusing existing Nulecule (as much as possible). The get an idea of what exists out there today, we have created the [Nulecule Library](https://github.com/projectatomic/nulecule-library). It is a starting point to find Nulecule to base your work on.
+
+To search the Nulecule Library, you can use `grasshopper --experimental nulecule index list` to list all available Nuleculized Applications within the library.
