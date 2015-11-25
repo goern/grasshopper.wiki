@@ -21,6 +21,7 @@ requirements:
     size: 1
 
 ```
+A more elaborated walk thru is available at http://b4mad.net/datenbrei/archives/2015/11/25/making-nuleculization-of-applications-faster/
 
 ## The Index
 
